@@ -4373,7 +4373,7 @@
 }
 
 .print-catalogue-card:hover .print-catalogue-media img {
-  transform: scale(1.02);
+  transform: none;
 }
 
 .print-catalogue-details {
@@ -4425,6 +4425,7 @@
   font-size: 0.84rem;
   color: var(--forest-ink);
   font-weight: 500;
+  min-height: 1.2em;
 }
 
 .print-catalogue-actions {
