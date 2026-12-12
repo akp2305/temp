@@ -99,9 +99,9 @@ const STUDIO_PRODUCTS = [
   // CYANOTYPE SUN PRINTS
   // --------------------------------------------------------------------
   {
-    id: "what-the-sun-kept-1",
-    slug: "what-the-sun-kept-1",
-    title: "What The Sun Kept I",
+    id: "what-the-sun-kept",
+    slug: "what-the-sun-kept",
+    title: "What The Sun Kept",
     category: "cyanotype",
     theme: "Botanical",
     year: "2026",
@@ -110,81 +110,27 @@ const STUDIO_PRODUCTS = [
     dimensions: "",
     frameDimensions: "",
     printDimensions: "",
-    edition: "Edition of 4 (1/4)",
+    edition: "1/4 (Edition of 4)",
     editionSize: 4,
     timeTaken: "",
     story: "The light moved on, but the shape of each leaf and flower stayed behind.\n\nThis work is an edition of four botanical cyanotypes, each bearing its own arrangement of flowers, leaves and the delicate fragments that fell away in the process. Made by placing plants directly onto hand-coated paper and exposing them to sunlight, each print records the fleeting presence of its botanical subjects. Where a stem, leaf or petal rested, its pale silhouette remained against a deepening blue. Once the plants were lifted and the paper washed, what remained was an impression of their presence. Recalling Anna Atkins’ cyanotype impressions of the 1840s, the series approaches each print as both specimen and portrait: not the entirety of a living thing, but a trace of what it leaves behind. Together, these four prints hold on to something the light has already taken away.",
     status: "available",
     images: [
-      "assets/img/prints/cyanotype-what-the-sun-kept-1.png"
-    ]
-  },
-  {
-    id: "what-the-sun-kept-2",
-    slug: "what-the-sun-kept-2",
-    title: "What The Sun Kept II",
-    category: "cyanotype",
-    theme: "Botanical",
-    year: "2026",
-    medium: "Cyanotype on paper",
-    paper: "",
-    dimensions: "",
-    frameDimensions: "",
-    printDimensions: "",
-    edition: "Edition of 4 (2/4)",
-    editionSize: 4,
-    timeTaken: "",
-    story: "The light moved on, but the shape of each leaf and flower stayed behind.\n\nThis work is an edition of four botanical cyanotypes, each bearing its own arrangement of flowers, leaves and the delicate fragments that fell away in the process. Made by placing plants directly onto hand-coated paper and exposing them to sunlight, each print records the fleeting presence of its botanical subjects. Where a stem, leaf or petal rested, its pale silhouette remained against a deepening blue. Once the plants were lifted and the paper washed, what remained was an impression of their presence. Recalling Anna Atkins’ cyanotype impressions of the 1840s, the series approaches each print as both specimen and portrait: not the entirety of a living thing, but a trace of what it leaves behind. Together, these four prints hold on to something the light has already taken away.",
-    status: "available",
-    images: [
-      "assets/img/prints/cyanotype-what-the-sun-kept-2.png"
-    ]
-  },
-  {
-    id: "what-the-sun-kept-3",
-    slug: "what-the-sun-kept-3",
-    title: "What The Sun Kept III",
-    category: "cyanotype",
-    theme: "Botanical",
-    year: "2026",
-    medium: "Cyanotype on paper",
-    paper: "",
-    dimensions: "",
-    frameDimensions: "",
-    printDimensions: "",
-    edition: "Edition of 4 (3/4)",
-    editionSize: 4,
-    timeTaken: "",
-    story: "The light moved on, but the shape of each leaf and flower stayed behind.\n\nThis work is an edition of four botanical cyanotypes, each bearing its own arrangement of flowers, leaves and the delicate fragments that fell away in the process. Made by placing plants directly onto hand-coated paper and exposing them to sunlight, each print records the fleeting presence of its botanical subjects. Where a stem, leaf or petal rested, its pale silhouette remained against a deepening blue. Once the plants were lifted and the paper washed, what remained was an impression of their presence. Recalling Anna Atkins’ cyanotype impressions of the 1840s, the series approaches each print as both specimen and portrait: not the entirety of a living thing, but a trace of what it leaves behind. Together, these four prints hold on to something the light has already taken away.",
-    status: "available",
-    images: [
-      "assets/img/prints/cyanotype-what-the-sun-kept-3.png"
-    ]
-  },
-  {
-    id: "what-the-sun-kept-4",
-    slug: "what-the-sun-kept-4",
-    title: "What The Sun Kept IV",
-    category: "cyanotype",
-    theme: "Botanical",
-    year: "2026",
-    medium: "Cyanotype on paper",
-    paper: "",
-    dimensions: "",
-    frameDimensions: "",
-    printDimensions: "",
-    edition: "Edition of 4 (4/4)",
-    editionSize: 4,
-    timeTaken: "",
-    story: "The light moved on, but the shape of each leaf and flower stayed behind.\n\nThis work is an edition of four botanical cyanotypes, each bearing its own arrangement of flowers, leaves and the delicate fragments that fell away in the process. Made by placing plants directly onto hand-coated paper and exposing them to sunlight, each print records the fleeting presence of its botanical subjects. Where a stem, leaf or petal rested, its pale silhouette remained against a deepening blue. Once the plants were lifted and the paper washed, what remained was an impression of their presence. Recalling Anna Atkins’ cyanotype impressions of the 1840s, the series approaches each print as both specimen and portrait: not the entirety of a living thing, but a trace of what it leaves behind. Together, these four prints hold on to something the light has already taken away.",
-    status: "available",
-    images: [
+      "assets/img/prints/cyanotype-what-the-sun-kept-1.png",
+      "assets/img/prints/cyanotype-what-the-sun-kept-2.png",
+      "assets/img/prints/cyanotype-what-the-sun-kept-3.png",
       "assets/img/prints/cyanotype-what-the-sun-kept-4.png"
+    ],
+    slideDetails: [
+      { title: "What The Sun Kept", edition: "1/4 (Edition of 4)" },
+      { title: "What The Sun Kept", edition: "2/4 (Edition of 4)" },
+      { title: "What The Sun Kept", edition: "3/4 (Edition of 4)" },
+      { title: "What The Sun Kept", edition: "4/4 (Edition of 4)" }
     ]
   },
   {
-    id: "prayers-flags",
-    slug: "prayers-flags",
+    id: "prayers",
+    slug: "prayers",
     title: "Flags",
     category: "cyanotype",
     theme: "Prayers",
@@ -194,40 +140,24 @@ const STUDIO_PRODUCTS = [
     dimensions: "",
     frameDimensions: "",
     printDimensions: "",
-    edition: "Edition of 2 (1/2)",
+    edition: "1/2 (Edition of 2)",
     editionSize: 2,
     timeTaken: "",
     story: "An Archive of Human Longing—A bell tied to a temple, a wish written on a piece of paper and left at a monastery. Two rituals, two very different places, but perhaps the same hope.\n\nThis cyanotype brings together photographs I took during my travels to two places: the bells at Naina Devi Temple in Nainital, where devotees tie bells as offerings, carrying their wishes and prayers; and handwritten wishes tied at a monastery in Japan.\n\nThe bells and the handwritten wishes are visually different, rooted in two distinct cultures and rituals. Yet, when brought together, they make us think about the same human impulse: the desire to be heard by something beyond ourselves.\nI find it beautiful how, across geographies, cultures and religions, we have found our own ways of reaching out to the divine. We tie, write, offer and leave behind little messages, hoping they will somehow find their way to the supreme.\n\nPerhaps prayer is one of the most universal expressions of being human. We ask, we hope, we surrender, and we wait.\n\nHow many of these wishes are answered remains a question of faith.",
     status: "available",
     images: [
-      "assets/img/prints/cyanotype-prayers-flag.png"
-    ]
-  },
-  {
-    id: "prayers-bells",
-    slug: "prayers-bells",
-    title: "Bells",
-    category: "cyanotype",
-    theme: "Prayers",
-    year: "2026",
-    medium: "Cyanotype on paper",
-    paper: "",
-    dimensions: "",
-    frameDimensions: "",
-    printDimensions: "",
-    edition: "Edition of 2 (2/2)",
-    editionSize: 2,
-    timeTaken: "",
-    story: "An Archive of Human Longing—A bell tied to a temple, a wish written on a piece of paper and left at a monastery. Two rituals, two very different places, but perhaps the same hope.\n\nThis cyanotype brings together photographs I took during my travels to two places: the bells at Naina Devi Temple in Nainital, where devotees tie bells as offerings, carrying their wishes and prayers; and handwritten wishes tied at a monastery in Japan.\n\nThe bells and the handwritten wishes are visually different, rooted in two distinct cultures and rituals. Yet, when brought together, they make us think about the same human impulse: the desire to be heard by something beyond ourselves.\nI find it beautiful how, across geographies, cultures and religions, we have found our own ways of reaching out to the divine. We tie, write, offer and leave behind little messages, hoping they will somehow find their way to the supreme.\n\nPerhaps prayer is one of the most universal expressions of being human. We ask, we hope, we surrender, and we wait.\n\nHow many of these wishes are answered remains a question of faith.",
-    status: "available",
-    images: [
+      "assets/img/prints/cyanotype-prayers-flag.png",
       "assets/img/prints/cyanotype-prayers-bells.png"
+    ],
+    slideDetails: [
+      { title: "Flags", edition: "1/2 (Edition of 2)" },
+      { title: "Bells", edition: "2/2 (Edition of 2)" }
     ]
   },
   {
-    id: "fragments-1",
-    slug: "fragments-1",
-    title: "Fragments I",
+    id: "fragments",
+    slug: "fragments",
+    title: "Fragments",
     category: "cyanotype",
     theme: "Architectural Abstractions",
     year: "2026",
@@ -236,60 +166,25 @@ const STUDIO_PRODUCTS = [
     dimensions: "",
     frameDimensions: "",
     printDimensions: "",
-    edition: "Edition of 3 (1/3)",
+    edition: "1/3 (Edition of 3)",
     editionSize: 3,
     timeTaken: "",
     story: "Architecture is often experienced as a whole, but sometimes it is the smaller details that catch our attention.\n\nA courtyard seen through a particular perspective, the unexpected rhythm of repeating concrete pipes, or the overlapping geometry of rooftops, with a tiny umbrella caught at the edge.\nThis series began with found images from magazines and the internet. Each image was selected for a particular visual quality that caught my attention: perspective, repetition, pattern and the unexpected details within ordinary architectural surroundings.\n\nThrough the cyanotype process, these images are reinterpreted as compositions of light, shadow and deep blue.\nEach print isolates a fragment of a larger space, drawing attention to details that might otherwise go unnoticed.\n\nPerhaps this is how we remember places too, not always as complete landscapes, but through fragments that stay with us.",
     status: "available",
     images: [
-      "assets/img/prints/cyanotype-fragments-1.png"
-    ]
-  },
-  {
-    id: "fragments-2",
-    slug: "fragments-2",
-    title: "Fragments II",
-    category: "cyanotype",
-    theme: "Architectural Abstractions",
-    year: "2026",
-    medium: "Cyanotype on paper",
-    paper: "",
-    dimensions: "",
-    frameDimensions: "",
-    printDimensions: "",
-    edition: "Edition of 3 (2/3)",
-    editionSize: 3,
-    timeTaken: "",
-    story: "Architecture is often experienced as a whole, but sometimes it is the smaller details that catch our attention.\n\nA courtyard seen through a particular perspective, the unexpected rhythm of repeating concrete pipes, or the overlapping geometry of rooftops, with a tiny umbrella caught at the edge.\nThis series began with found images from magazines and the internet. Each image was selected for a particular visual quality that caught my attention: perspective, repetition, pattern and the unexpected details within ordinary architectural surroundings.\n\nThrough the cyanotype process, these images are reinterpreted as compositions of light, shadow and deep blue.\nEach print isolates a fragment of a larger space, drawing attention to details that might otherwise go unnoticed.\n\nPerhaps this is how we remember places too, not always as complete landscapes, but through fragments that stay with us.",
-    status: "available",
-    images: [
-      "assets/img/prints/cyanotype-fragments-2.png"
-    ]
-  },
-  {
-    id: "fragments-3",
-    slug: "fragments-3",
-    title: "Fragments III",
-    category: "cyanotype",
-    theme: "Architectural Abstractions",
-    year: "2026",
-    medium: "Cyanotype on paper",
-    paper: "",
-    dimensions: "",
-    frameDimensions: "",
-    printDimensions: "",
-    edition: "Edition of 3 (3/3)",
-    editionSize: 3,
-    timeTaken: "",
-    story: "Architecture is often experienced as a whole, but sometimes it is the smaller details that catch our attention.\n\nA courtyard seen through a particular perspective, the unexpected rhythm of repeating concrete pipes, or the overlapping geometry of rooftops, with a tiny umbrella caught at the edge.\nThis series began with found images from magazines and the internet. Each image was selected for a particular visual quality that caught my attention: perspective, repetition, pattern and the unexpected details within ordinary architectural surroundings.\n\nThrough the cyanotype process, these images are reinterpreted as compositions of light, shadow and deep blue.\nEach print isolates a fragment of a larger space, drawing attention to details that might otherwise go unnoticed.\n\nPerhaps this is how we remember places too, not always as complete landscapes, but through fragments that stay with us.",
-    status: "available",
-    images: [
+      "assets/img/prints/cyanotype-fragments-1.png",
+      "assets/img/prints/cyanotype-fragments-2.png",
       "assets/img/prints/cyanotype-fragments-3.png"
+    ],
+    slideDetails: [
+      { title: "Fragments", edition: "1/3 (Edition of 3)" },
+      { title: "Fragments", edition: "2/3 (Edition of 3)" },
+      { title: "Fragments", edition: "3/3 (Edition of 3)" }
     ]
   },
   {
-    id: "within",
-    slug: "within",
+    id: "within-elsewhere",
+    slug: "within-elsewhere",
     title: "Within",
     category: "cyanotype",
     theme: "Familiarity",
@@ -299,34 +194,18 @@ const STUDIO_PRODUCTS = [
     dimensions: "",
     frameDimensions: "",
     printDimensions: "",
-    edition: "Edition of 2 (1/2)",
+    edition: "1/2 (Edition of 2)",
     editionSize: 2,
     timeTaken: "",
     story: "Both these cyanotypes began with photographs of architectural patterns, taken in two very different places.\n\nWhat interests me in the first work is the layering: the repeated geometry of the jaali, the paintings visible behind it and the edge of a chair entering the frame. Together, these elements bring different fragments of a familiar domestic space into view.\n\nThe second work comes from a photograph taken during a trip to Korea, where I was drawn to the patterned structure of a window and the way light moved through it. It is an observation made elsewhere, far from home.\nWhat connects the two is repetition. It is interesting how we recognise familiar visual rhythms across places, even when the environments themselves are entirely different.\n\nOne pattern exists within my immediate surroundings, and the other is encountered somewhere distant. Yet the eye is drawn to the same visual quality.\n\nWhile Within speaks of familiarity, intimacy and the domestic environment,\nElsewhere is about recognising something familiar in an unfamiliar place.\n\nThrough cyanotype, these photographs become studies of geometry, light and repetition, bringing two very different environments into conversation.",
     status: "available",
     images: [
-      "assets/img/prints/cyanotype-within.png"
-    ]
-  },
-  {
-    id: "elsewhere",
-    slug: "elsewhere",
-    title: "Elsewhere",
-    category: "cyanotype",
-    theme: "Familiarity",
-    year: "2026",
-    medium: "Cyanotype on paper",
-    paper: "",
-    dimensions: "",
-    frameDimensions: "",
-    printDimensions: "",
-    edition: "Edition of 2 (2/2)",
-    editionSize: 2,
-    timeTaken: "",
-    story: "Both these cyanotypes began with photographs of architectural patterns, taken in two very different places.\n\nWhat interests me in the first work is the layering: the repeated geometry of the jaali, the paintings visible behind it and the edge of a chair entering the frame. Together, these elements bring different fragments of a familiar domestic space into view.\n\nThe second work comes from a photograph taken during a trip to Korea, where I was drawn to the patterned structure of a window and the way light moved through it. It is an observation made elsewhere, far from home.\nWhat connects the two is repetition. It is interesting how we recognise familiar visual rhythms across places, even when the environments themselves are entirely different.\n\nOne pattern exists within my immediate surroundings, and the other is encountered somewhere distant. Yet the eye is drawn to the same visual quality.\n\nWhile Within speaks of familiarity, intimacy and the domestic environment,\nElsewhere is about recognising something familiar in an unfamiliar place.\n\nThrough cyanotype, these photographs become studies of geometry, light and repetition, bringing two very different environments into conversation.",
-    status: "available",
-    images: [
+      "assets/img/prints/cyanotype-within.png",
       "assets/img/prints/cyanotype-elsewhere.png"
+    ],
+    slideDetails: [
+      { title: "Within", edition: "1/2 (Edition of 2)" },
+      { title: "Elsewhere", edition: "2/2 (Edition of 2)" }
     ]
   },
   {

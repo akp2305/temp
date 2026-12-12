@@ -16,6 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initSmoothScroll();
   initPrintsHeroCarousel();
   initPrintsMediumDrilldown();
+  initCatalogueSliders();
   initEnquiryForm();
 });
 
@@ -669,6 +670,118 @@ function initPrintsMediumDrilldown() {
 
   // Default: activate linocut initially with open arrow
   openMedium("linocut", false);
+}
+
+// 12. Series Image Slider inside Print Catalogue Cards
+function initCatalogueSliders() {
+  const sliders = document.querySelectorAll("[data-catalogue-slider]");
+  if (!sliders.length) return;
+
+  sliders.forEach((slider) => {
+    const card = slider.closest(".print-catalogue-card");
+    const slides = Array.from(slider.querySelectorAll(".catalogue-slide"));
+    const dots = Array.from(slider.querySelectorAll(".catalogue-slider-dot"));
+    const prevBtn = slider.querySelector(".catalogue-slider-prev");
+    const nextBtn = slider.querySelector(".catalogue-slider-next");
+    if (slides.length <= 1) return;
+
+    let current = 0;
+
+    function syncCardDetails(slide) {
+      if (!card || !slide) return;
+      const slideTitle = slide.getAttribute("data-slide-title");
+      const slideEdition = slide.getAttribute("data-slide-edition");
+      const slideFrame = slide.getAttribute("data-slide-frame");
+      const slidePrint = slide.getAttribute("data-slide-print");
+      const slideTime = slide.getAttribute("data-slide-time");
+
+      const titleEl = card.querySelector(".print-catalogue-title");
+      if (titleEl && slideTitle !== null) {
+        titleEl.textContent = slideTitle;
+      }
+
+      const editionEl = card.querySelector('[data-spec="edition"]');
+      if (editionEl && slideEdition !== null) {
+        editionEl.textContent = slideEdition;
+      }
+
+      const frameEl = card.querySelector('[data-spec="frame"]');
+      if (frameEl && slideFrame !== null) {
+        frameEl.textContent = slideFrame;
+      }
+
+      const printEl = card.querySelector('[data-spec="print"]');
+      if (printEl && slidePrint !== null) {
+        printEl.textContent = slidePrint;
+      }
+
+      const timeEl = card.querySelector('[data-spec="time"]');
+      if (timeEl && slideTime !== null) {
+        timeEl.textContent = slideTime;
+      }
+
+      const waBtn = card.querySelector(".print-catalogue-actions .btn-whatsapp");
+      if (waBtn && slideTitle) {
+        const waLabel = slideEdition ? `${slideTitle} (${slideEdition})` : slideTitle;
+        waBtn.href = `https://wa.me/919897455555?text=${encodeURIComponent(`Hi Anisha! I'd love to inquire about the price of ${waLabel}.`)}`;
+      }
+    }
+
+    function showSlide(index) {
+      const nextIndex = (index + slides.length) % slides.length;
+      slides.forEach((s, idx) => s.classList.toggle("active", idx === nextIndex));
+      dots.forEach((d, idx) => {
+        const isActive = idx === nextIndex;
+        d.classList.toggle("active", isActive);
+        d.setAttribute("aria-selected", isActive ? "true" : "false");
+      });
+      current = nextIndex;
+      slider.setAttribute("data-active-slide-index", String(current));
+      syncCardDetails(slides[current]);
+    }
+
+    if (prevBtn) {
+      prevBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        showSlide(current - 1);
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        showSlide(current + 1);
+      });
+    }
+
+    dots.forEach((dot, idx) => {
+      dot.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        showSlide(idx);
+      });
+    });
+
+    let touchStartX = 0;
+    slider.addEventListener("touchstart", (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    slider.addEventListener("touchend", (e) => {
+      const diff = touchStartX - e.changedTouches[0].screenX;
+      if (Math.abs(diff) > 35) {
+        if (diff > 0) {
+          showSlide(current + 1);
+        } else {
+          showSlide(current - 1);
+        }
+      }
+    }, { passive: true });
+
+    showSlide(0);
+  });
 }
 
 // 10. Contact Enquiry Form Handler (Delivers directly to printmakingpainting@gmail.com)

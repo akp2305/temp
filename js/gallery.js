@@ -308,7 +308,7 @@ class StudioGallery {
     }
   }
 
-  openModal(product, updateHash = true) {
+  openModal(product, updateHash = true, initialSlide = 0) {
     if (!product) return;
     this.activeModalProduct = product;
 
@@ -330,7 +330,11 @@ class StudioGallery {
 
     const isSold = product.status === "sold";
     const isPainting = product.category === "paintings";
-    const mainImg = resolveAssetUrl(product.images[0]);
+    const safeInitialIdx = Math.max(0, Math.min(Number(initialSlide) || 0, Math.max(0, product.images.length - 1)));
+    const activeSlideDetail = (Array.isArray(product.slideDetails) && product.slideDetails[safeInitialIdx]) || null;
+    const displayTitle = (activeSlideDetail && activeSlideDetail.title) || product.title;
+    const displayEdition = (activeSlideDetail && activeSlideDetail.edition) || product.edition;
+    const mainImg = resolveAssetUrl(product.images[safeInitialIdx]);
 
     // Edition badge formatting (paintings are unique originals, not limited editions)
     let editionBadgeHtml = "";
@@ -338,8 +342,8 @@ class StudioGallery {
       editionBadgeHtml = `<div class="modal-edition-badge"><span class="sticker sticker-sold">Sold Out Edition</span></div>`;
     } else if (isPainting) {
       editionBadgeHtml = `<div class="modal-edition-badge"><span class="sticker sticker-edition">Original Painting · 1 of 1</span></div>`;
-    } else if (product.edition) {
-      editionBadgeHtml = `<div class="modal-edition-badge"><span class="sticker sticker-edition">${product.edition}</span></div>`;
+    } else if (displayEdition) {
+      editionBadgeHtml = `<div class="modal-edition-badge"><span class="sticker sticker-edition">${displayEdition}</span></div>`;
     } else if (product.editionSize && product.editionNumberAvailable) {
       editionBadgeHtml = `<div class="modal-edition-badge"><span class="sticker sticker-edition">Edition of ${product.editionSize} · ${product.editionNumberAvailable} available</span></div>`;
     } else if (product.editionSize) {
@@ -352,12 +356,12 @@ class StudioGallery {
         <!-- Gallery column -->
         <div class="modal-gallery-col">
           <div class="modal-main-img-wrap">
-            <img class="modal-main-img" id="modal-active-img" src="${mainImg}" alt="${product.title}">
+            <img class="modal-main-img" id="modal-active-img" src="${mainImg}" alt="${displayTitle}">
           </div>
           ${product.images.length > 1 ? `
             <div class="modal-thumbnails">
               ${product.images.map((img, idx) => `
-                <div class="modal-thumb ${idx === 0 ? 'active' : ''}" data-thumb-src="${resolveAssetUrl(img)}">
+                <div class="modal-thumb ${idx === safeInitialIdx ? 'active' : ''}" data-thumb-index="${idx}" data-thumb-src="${resolveAssetUrl(img)}">
                   <img src="${resolveAssetUrl(img)}" alt="Thumbnail ${idx + 1}">
                 </div>
               `).join("")}
@@ -368,7 +372,7 @@ class StudioGallery {
         <!-- Info column -->
         <div class="modal-info-col">
           ${editionBadgeHtml}
-          <h2 class="modal-title">${product.title}</h2>
+          <h2 class="modal-title">${displayTitle}</h2>
           <div class="modal-price-row">
             <span class="modal-price">Price on Request</span>
             <span style="font-size:var(--text-xs); color:var(--ink-muted);">Direct studio inquiry via WhatsApp</span>
@@ -394,10 +398,10 @@ class StudioGallery {
                 <span class="spec-label">Work Type</span>
                 <span class="spec-val">Unique Original Work (1 of 1)</span>
               </div>
-            ` : (product.edition ? `
+            ` : (displayEdition ? `
               <div class="modal-spec-item">
                 <span class="spec-label">Edition</span>
-                <span class="spec-val">${product.edition}</span>
+                <span class="spec-val" id="modal-spec-edition">${displayEdition}</span>
               </div>
             ` : '')}
             ${product.dimensions ? `
@@ -422,12 +426,12 @@ class StudioGallery {
 
           <div class="modal-actions">
             ${isSold ? `
-              <a class="btn btn-whatsapp btn-lg" style="width:100%; justify-content:center;" href="https://wa.me/919897455555?text=${encodeURIComponent(`Hi Anisha! I saw that "${product.title}" is archived/sold out. Could you please let me know if a reprint or custom commission is possible?`)}" target="_blank" rel="noopener">
+              <a class="btn btn-whatsapp btn-lg" style="width:100%; justify-content:center;" href="https://wa.me/919897455555?text=${encodeURIComponent(`Hi Anisha! I saw that "${displayTitle}" is archived/sold out. Could you please let me know if a reprint or custom commission is possible?`)}" target="_blank" rel="noopener">
                 Ask About Reprint / Commission on WhatsApp 💬
               </a>
             ` : `
               <div class="modal-actions-row">
-                <a class="btn btn-whatsapp btn-lg" style="flex:1; justify-content:center;" href="https://wa.me/919897455555?text=${encodeURIComponent(isPainting ? `Hi Anisha! I'd love to inquire about the price and availability of your original painting "${product.title}".` : `Hi Anisha! I'd love to inquire about the price and availability of "${product.title}".`)}" target="_blank" rel="noopener">
+                <a class="btn btn-whatsapp btn-lg" id="modal-wa-cta" style="flex:1; justify-content:center;" href="https://wa.me/919897455555?text=${encodeURIComponent(isPainting ? `Hi Anisha! I'd love to inquire about the price and availability of your original painting "${displayTitle}".` : `Hi Anisha! I'd love to inquire about the price and availability of "${displayTitle}${displayEdition ? ` (${displayEdition})` : ''}".`)}" target="_blank" rel="noopener">
                   DM on WhatsApp for Price 💬
                 </a>
               </div>
@@ -456,6 +460,23 @@ class StudioGallery {
         thumb.classList.add("active");
         const activeImg = dialog.querySelector("#modal-active-img");
         if (activeImg) activeImg.src = thumb.dataset.thumbSrc;
+
+        const thumbIdx = parseInt(thumb.dataset.thumbIndex, 10);
+        if (Array.isArray(product.slideDetails) && product.slideDetails[thumbIdx]) {
+          const detail = product.slideDetails[thumbIdx];
+          const modalTitleEl = dialog.querySelector(".modal-title");
+          if (modalTitleEl && detail.title) modalTitleEl.textContent = detail.title;
+          if (activeImg && detail.title) activeImg.alt = detail.title;
+          const badgeSticker = dialog.querySelector(".modal-edition-badge .sticker");
+          if (badgeSticker && detail.edition) badgeSticker.textContent = detail.edition;
+          const editionSpecEl = dialog.querySelector("#modal-spec-edition");
+          if (editionSpecEl && detail.edition) editionSpecEl.textContent = detail.edition;
+          const waCtaEl = dialog.querySelector("#modal-wa-cta");
+          if (waCtaEl && detail.title) {
+            const label = `${detail.title}${detail.edition ? ` (${detail.edition})` : ""}`;
+            waCtaEl.href = `https://wa.me/919897455555?text=${encodeURIComponent(`Hi Anisha! I'd love to inquire about the price and availability of "${label}".`)}`;
+          }
+        }
       });
     });
 
@@ -480,10 +501,10 @@ class StudioGallery {
     });
   }
 
-  openModalById(idOrSlug) {
+  openModalById(idOrSlug, initialSlide = 0) {
     const product = this.products.find(p => p.id === idOrSlug || p.slug === idOrSlug);
     if (product) {
-      this.openModal(product, true);
+      this.openModal(product, true, initialSlide);
     }
   }
 
@@ -509,18 +530,20 @@ class StudioGallery {
 
 // Global delegated listener for any data-artwork-id trigger across all pages
 document.addEventListener("click", (e) => {
+  if (e.target.closest(".catalogue-slider-btn, .catalogue-slider-dot")) return;
   const trigger = e.target.closest("[data-artwork-id]");
   if (trigger) {
     const artworkId = trigger.getAttribute("data-artwork-id");
+    const slideIdx = parseInt(trigger.getAttribute("data-active-slide-index") || "0", 10) || 0;
     if (artworkId) {
       e.preventDefault();
       if (window.studioGallery) {
-        window.studioGallery.openModalById(artworkId);
+        window.studioGallery.openModalById(artworkId, slideIdx);
       } else {
         const products = window.STUDIO_PRODUCTS || [];
         const gallery = new StudioGallery(products);
         window.studioGallery = gallery;
-        gallery.openModalById(artworkId);
+        gallery.openModalById(artworkId, slideIdx);
       }
     }
   }
