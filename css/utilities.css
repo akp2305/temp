@@ -898,6 +898,16 @@ section[id] {
     padding: 1.25rem !important;
   }
 
+  .print-catalogue-media {
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: 4 / 3;
+  }
+
+  .print-catalogue-media.catalogue-slider {
+    aspect-ratio: 10 / 11;
+  }
+
   .print-specs-list {
     grid-template-columns: 1fr !important;
     gap: 0.5rem !important;
