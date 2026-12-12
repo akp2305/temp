@@ -717,11 +717,12 @@
 .hero-showcase-img {
   width: 100%;
   height: auto;
-  aspect-ratio: 1086 / 841;
+  max-height: calc(100vh - 135px);
+  max-height: calc(100dvh - 135px);
   object-fit: contain;
   object-position: center;
   display: block;
-  margin: 0;
+  margin: 0 auto;
   padding: 0;
   box-shadow: none;
   transition: opacity 0.28s ease, transform 0.35s ease;
@@ -3825,7 +3826,9 @@
 .prints-hero-carousel {
   position: relative;
   width: 100%;
-  aspect-ratio: 1086 / 841;
+  height: min(calc(100vh - 135px), 77.44vw);
+  height: min(calc(100dvh - 135px), 77.44vw);
+  min-height: 300px;
   margin: 0;
   padding: 0;
   overflow: hidden;
