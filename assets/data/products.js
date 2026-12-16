@@ -11,27 +11,6 @@ const STUDIO_PRODUCTS = [
   // LINOCUT RELIEF PRINTS
   // --------------------------------------------------------------------
   {
-    id: "moon",
-    slug: "moon",
-    title: "Moon",
-    category: "linocut",
-    theme: "Symbols",
-    year: "2026",
-    medium: "Linocut on paper",
-    paper: "300gsm Handcrafted Indian Khadi Cotton Rag Paper",
-    dimensions: "Frame: 20 × 17 cm · Print: 8.2 × 6.7 cm",
-    frameDimensions: "20 × 17 cm",
-    printDimensions: "8.2 × 6.7 cm",
-    edition: "Limited Edition of 6",
-    editionSize: 6,
-    timeTaken: "3 hours · Hand carving and printing",
-    story: "Moon is a small linocut print that began as a rough idea carved into a block. It is the first piece in a series made for Shiva, and the moon was chosen as the softest way in. Small in scale, it carries the whole series.",
-    status: "available",
-    images: [
-      "assets/img/prints/moon.jpg"
-    ]
-  },
-  {
     id: "ordinary-objects-1",
     slug: "ordinary-objects-1",
     title: "Ordinary Objects 1",
@@ -43,13 +22,13 @@ const STUDIO_PRODUCTS = [
     dimensions: "Frame: 61 × 52 cm · Print: 44.2 × 29.2 cm",
     frameDimensions: "61 × 52 cm",
     printDimensions: "44.2 × 29.2 cm",
-    edition: "Limited Edition of 8",
+    edition: "1/8 (Edition of 8)",
     editionSize: 8,
     timeTaken: "45 hours · Hand carving and printing",
     story: "Ordinary Objects is a linocut that grew out of the covid period, when being homebound changed the way familiar surroundings were seen. Objects often overlooked countless times began to get noticed and became the whole world around me.\n\nThis piece observe a lamp, a tea set, umbrella, the most familiar object found around us. We tend to notice spaces when something changes. This series began noticing what was already there. Some of these objects are just things I’ve grown up around. These are small things which occupy the micro spaces in macroenvironment.",
     status: "available",
     images: [
-      "assets/img/prints/ordinary-objects-1.jpg"
+      "assets/img/prints/ordinary-objects-1.png"
     ]
   },
   {
@@ -64,13 +43,55 @@ const STUDIO_PRODUCTS = [
     dimensions: "Frame: 61 × 52 cm · Print: 44.2 × 29.2 cm",
     frameDimensions: "61 × 52 cm",
     printDimensions: "44.2 × 29.2 cm",
-    edition: "Limited Edition of 7",
+    edition: "4/7 (Edition of 7)",
     editionSize: 7,
     timeTaken: "44 hours · Hand carving and printing",
     story: "Ordinary Objects 3 continues the Micro Spaces in Macroenviornment series, looking closely at the familiar spaces and objects that usually pass unnoticed: a candle, a flower, a few bottles on a shelf, a checkered floor.\n\nDocumenting them reveals the ordinary things that make a home a home. Every texture, line of hatching and shade was carved by hand, one cut at a time, with no undo once the block is cut. The closer you look, the less ordinary it becomes.",
     status: "available",
     images: [
-      "assets/img/prints/ordinary-objects-3.jpg"
+      "assets/img/prints/ordinary-objects-3.png"
+    ]
+  },
+  {
+    id: "avart",
+    slug: "avart",
+    title: "Avart",
+    category: "linocut",
+    theme: "Shiva through repetition",
+    year: "2026",
+    medium: "Linocut on paper",
+    paper: "",
+    dimensions: "Frame: 52 × 61 cm · Print: 30 × 29.5 cm",
+    frameDimensions: "52 × 61 cm",
+    printDimensions: "30 × 29.5 cm",
+    edition: "7/9 (Edition of 9)",
+    editionSize: 9,
+    timeTaken: "40 hours · Hand carving and printing",
+    story: "108 Avart | A meditation in repetition\n\nAs a printmaker, this is my first conceptual work. Making this piece has been one of the most meditative processes of this year for me. I began with an idea of carving 108 moons. One after another, patiently, repetitively, almost instinctively.\n\nBut somewhere along the way, I lost count. I didn’t realise I had carved more than 108 until I finally printed the work. And then came the question: should I remove the last three rows to bring it back to 108? I could have. It would have made the work truer to the original idea. But somehow, my heart wouldn’t let me.\n\nPerhaps the process had become more important than the number. Perhaps the moons had acquired a life of their own. Or perhaps some things are meant to remain just as they unfold.",
+    status: "available",
+    images: [
+      "assets/img/prints/avart.png"
+    ]
+  },
+  {
+    id: "moon",
+    slug: "moon",
+    title: "Moon",
+    category: "linocut",
+    theme: "Symbols",
+    year: "2026",
+    medium: "Linocut on paper",
+    paper: "300gsm Handcrafted Indian Khadi Cotton Rag Paper",
+    dimensions: "Frame: 20 × 17 cm · Print: 8.2 × 6.7 cm",
+    frameDimensions: "20 × 17 cm",
+    printDimensions: "8.2 × 6.7 cm",
+    edition: "4/6 (Edition of 6)",
+    editionSize: 6,
+    timeTaken: "3 hours · Hand carving and printing",
+    story: "Moon is a small linocut print that began as a rough idea carved into a block. It is the first piece in a series made for Shiva, and the moon was chosen as the softest way in. Small in scale, it carries the whole series.",
+    status: "available",
+    images: [
+      "assets/img/prints/moon.png"
     ]
   },
   {
@@ -85,13 +106,13 @@ const STUDIO_PRODUCTS = [
     dimensions: "Frame: 31.5 × 23 cm",
     frameDimensions: "31.5 × 23 cm",
     printDimensions: "21 × 15 cm",
-    edition: "Edition of 6",
+    edition: "1/6 (Edition of 6)",
     editionSize: 6,
     timeTaken: "10 hours · Hand carving and printing",
     story: "Shelter looks at fatherhood through the ordinary things: a shirt pocket, always full, and an umbrella. Brought together in one print, these two forms speak of protection, provision and the quiet things that often go unnoticed. It is also an expression of gratitude for everything received while standing under someones’s shelter.",
     status: "available",
     images: [
-      "assets/img/prints/shelter.jpg"
+      "assets/img/prints/shelter.png"
     ]
   },
 
