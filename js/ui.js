@@ -465,6 +465,8 @@ function initMiniSlideshows() {
     let current = 0;
     const intervalTime = parseInt(container.getAttribute("data-interval"), 10) || 3200;
 
+    const artworkCard = container.closest("[data-artwork-id]");
+
     function showSlide(index) {
       slides.forEach((slide, idx) => {
         slide.classList.toggle("active", idx === index);
@@ -472,6 +474,12 @@ function initMiniSlideshows() {
       dots.forEach((dot, idx) => {
         dot.classList.toggle("active", idx === index);
       });
+      if (artworkCard && slides[index]) {
+        const slideId = slides[index].getAttribute("data-slide-artwork-id");
+        if (slideId) {
+          artworkCard.setAttribute("data-artwork-id", slideId);
+        }
+      }
       current = index;
     }
 

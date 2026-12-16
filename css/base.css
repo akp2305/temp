@@ -135,6 +135,8 @@ h4 {
 p {
   color: var(--text-muted);
   line-height: var(--leading-normal);
+  text-align: justify;
+  text-justify: inter-word;
   text-wrap: pretty;
 }
 
@@ -142,6 +144,8 @@ p.lead {
   font-size: var(--text-md);
   color: var(--text-muted);
   line-height: var(--leading-relaxed);
+  text-align: justify;
+  text-justify: inter-word;
   text-wrap: pretty;
 }
 
@@ -240,6 +244,7 @@ section[id] {
   font-family: var(--font-body);
   font-size: clamp(0.96rem, 1.1vw, 1.08rem);
   color: var(--text-muted);
+  text-align: center;
   text-wrap: pretty;
   max-width: 640px;
   margin-inline: auto;
