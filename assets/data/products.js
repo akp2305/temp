@@ -399,6 +399,27 @@ const STUDIO_PRODUCTS = [
     ]
   },
 
+  // --------------------------------------------------------------------
+  // ORIGINAL PAINTINGS
+  // --------------------------------------------------------------------
+  {
+    id: "joy",
+    slug: "joy",
+    title: "Joy",
+    category: "paintings",
+    theme: "Happiness",
+    year: "2026",
+    medium: "Acrylic on canvas",
+    dimensions: "3 × 2.5 ft",
+    edition: "Original Work",
+    editionSize: 1,
+    timeTaken: "",
+    story: "Joy is central to this work and colour is how we have expressed it. This painting reflects the balance I seek between structure and spontaneity. It is quite like my life and how I am structured and spontaneous, conventional yet unconventional in my own way….\n\nThis work is intended as a sensory experience: heightened, warm hues meet a deep, enveloping green, producing a sense of intensity and generosity. I am interested in how colour can communicate feeling before a subject is fully recognised, and the immediate warmth it can offer. I think of colour as a way of conveying affection and happiness, and this painting is built around that idea. Its beautiful to see how an ordinary thing like a flower can have a character of its own.\n\nFor me, repetition is also a way of working. The act of building this work involved returning to the same shape, the same gesture and the same relationship of colours, again and again, until a rhythm was established.\n\nMy hope is that this painting invites curiosity and a moment of discovery, allowing each viewer to find their own emotional connection to it.",
+    status: "available",
+    images: [
+      "assets/img/paintings/joy.png"
+    ]
+  },
   {
     id: "fish-painting",
     slug: "marking-the-fish",
@@ -433,6 +454,186 @@ const STUDIO_PRODUCTS = [
     status: "available",
     images: [
       "assets/img/paintings/forest-painting.jpg"
+    ]
+  },
+  {
+    id: "renaissance",
+    slug: "renaissance",
+    title: "RENAISSANCE",
+    category: "paintings",
+    theme: "",
+    year: "2021",
+    medium: "Acrylic on Gallery Wrapped Canvas",
+    dimensions: "3 × 3 ft",
+    edition: "Original Work",
+    editionSize: 1,
+    timeTaken: "",
+    story: "This piece is set against a deep, moody green background because I wanted it to feel like a quiet moment of personal realization. The pot sits in the shadows like a forgotten treasure caught in a sudden beam of soft light.\n\nThink about that feeling of waking up inside, when an ordinary day or a tired routine suddenly shifts because you finally figured something out. For me, real change usually happens away from all the noise of the world, in those still spaces when you finally let yourself see things differently.",
+    status: "available",
+    images: [
+      "assets/img/paintings/renaissance.png"
+    ]
+  },
+  {
+    id: "modernism",
+    slug: "modernism",
+    title: "MODERNISM",
+    category: "paintings",
+    theme: "",
+    year: "2021",
+    medium: "Acrylic on Gallery Wrapped Canvas",
+    dimensions: "3 × 3 ft",
+    edition: "Original Work",
+    editionSize: 1,
+    timeTaken: "",
+    story: "This artwork aims to strip away all the extra noise and just focus on something raw and strong, which is why it is drenched in this bold, unapologetic red. The metallic pot just sits there, commanding the whole space.\n\nThat fiery red background felt like an emotional furnace to me, capturing the crazy rush and pressure of everyday life right now. I wanted to talk about the tension between where we come from and how we want to break free, showing what it feels like to hold your ground when everything around you is moving too fast.",
+    status: "available",
+    images: [
+      "assets/img/paintings/modernism.png"
+    ]
+  },
+  {
+    id: "the-supreme",
+    slug: "the-supreme",
+    title: "THE SUPREME",
+    category: "paintings",
+    theme: "",
+    year: "2021",
+    medium: "Acrylic and Heavy Texturing on Gallery wrapped canvas",
+    dimensions: "3.5 × 2.5 ft",
+    edition: "Original Work",
+    editionSize: 1,
+    timeTaken: "",
+    story: "This artwork channel something deeply spiritual and powerful, working through thick textures and burning shades of red and gold. The composition centers around a sacred linga standing tall against a fiery horizon, crowned with a crescent moon, while ancient corridors stretch into the distance.\n\nFor me, this painting is about an unshakeable presence, that anchor of divine strength and stability when the world around you feels like it's blazing with chaos. I wanted to capture the feeling of finding absolute stillness and devotion right in the middle of a raging storm.",
+    status: "available",
+    images: [
+      "assets/img/paintings/the-supreme.png"
+    ]
+  },
+  {
+    id: "ganeshas-dance",
+    slug: "ganeshas-dance",
+    title: "GANESHA’S DANCE",
+    category: "paintings",
+    theme: "",
+    year: "2021",
+    medium: "Acrylic and Mixed Media on gallery wrapped canvas",
+    dimensions: "3.5 × 2.5 ft",
+    edition: "Original Work",
+    editionSize: 1,
+    timeTaken: "",
+    story: "This piece feel alive with movement, energy and joy. Vibrant oranges and deep reds, built up with expressive mixed media, give the surface a warmth that feels festive and celebratory. At the centre is Ganesha, caught mid-dance. His flowing, dynamic posture carries a joyful rhythm, as if the whole canvas is moving with him.\n\nGanesha is the remover of obstacles, and here he does not clear the path with force. He dances right through it, light on his feet and smiling. While working on the textures, I was thinking about letting go of rigidity and allowing life to move with a natural, divine grace. This painting is about celebration, about meeting obstacles with a light heart, and about dancing through the chaos with a smile.",
+    status: "available",
+    images: [
+      "assets/img/paintings/ganeshas-dance.png"
+    ]
+  },
+  {
+    id: "sukh-karta",
+    slug: "sukh-karta",
+    title: "SUKH KARTA",
+    category: "paintings",
+    theme: "",
+    year: "2021",
+    medium: "Acrylic on Gallery wrapped Canvas",
+    dimensions: "2.5 × 2.5 ft",
+    edition: "Original Work",
+    editionSize: 1,
+    timeTaken: "",
+    story: "This painting came from a place of seeking comfort and grace, using rich emerald greens and warm amber strokes that feel almost protective. At the bottom, a gentle offering rests in a bowl, while flowing, organic shapes sweep across the upper canvas like a benevolent presence wrapping around the space.\n\nWhen I created this, I wanted to evoke that deep sense of relief and safety you feel when someone takes your worries away. For me, it’s about inviting peace into a heavy room, reminding myself that comfort and grace can always be found even in the most textured, complicated moments of life.",
+    status: "available",
+    images: [
+      "assets/img/paintings/sukh-karta.png"
+    ]
+  },
+  {
+    id: "one-2-one",
+    slug: "one-2-one",
+    title: "ONE 2 ONE",
+    category: "paintings",
+    theme: "",
+    year: "2021",
+    medium: "Acrylic and Heavy Texturing on Gallery Wrapped Canvas",
+    dimensions: "4 × 2.5 ft",
+    edition: "Original Work",
+    editionSize: 1,
+    timeTaken: "",
+    story: "This is a landscape of human connection. Warm oranges, pinks and golds bleed into one another across a rugged, weathered surface, the way feelings spill between two people when they finally talk honestly. Scattered across the terrain are tiny Shiva lingas. Each one stands alone, a small point of stillness in a vast land, just as each of us is a small, separate presence in a world far bigger than we are. But the painting is really about the ground between them. It is rough and unfinished, and crossing it is never smooth. It is awkward, uncertain and deeply human. For me, those one-on-one conversations are the quiet centres that give the landscape meaning. Real closeness takes effort. You have to cross the emotional terrain to reach another person, and the reaching is as sacred as the arriving.",
+    status: "available",
+    images: [
+      "assets/img/paintings/one-2-one.png"
+    ]
+  },
+  {
+    id: "city-of-joy-and-colors",
+    slug: "city-of-joy-and-colors",
+    title: "CITY OF JOY AND COLORS",
+    category: "paintings",
+    theme: "",
+    year: "2020",
+    medium: "Acrylic Impasto on Gallery wrapped Canvas, Framed",
+    dimensions: "3.5 × 2.5 ft",
+    edition: "Original Work",
+    editionSize: 1,
+    timeTaken: "",
+    story: "This artwork captures that messy, electric feeling of a city waking up all around. It felt like putting together a patchwork of real life, bright pinks, yellows, and turquoises crashing against dark, gritty shadows. When I was building up all that thick texture, I was thinking about crowded streets and the quiet, heavy thoughts we all carry around in the background.\n\nThis piece is about finding a spark of happiness when you feel totally boxed in, and celebrating anyway. I wanted to remind myself that joy isn't about everything being fine; it’s that stubborn, colorful choice to keep moving forward no matter what.",
+    status: "available",
+    images: [
+      "assets/img/paintings/city-of-joy-and-colors.png"
+    ]
+  },
+  {
+    id: "neelkanth",
+    slug: "neelkanth",
+    title: "NEELKANTH",
+    category: "paintings",
+    theme: "",
+    year: "2020",
+    medium: "Acrylic and Heavy Texturing on canvas",
+    dimensions: "1.2 × 1.2 ft",
+    edition: "Original Work",
+    editionSize: 1,
+    timeTaken: "",
+    story: "This one is small in size, but it holds so much feeling for me. I wanted to contrast a dark, heavy midnight blue with a bright, glowing core of orange and gold. I was thinking about taking in the hard stuff absorbing the stress and trying to turn it into something lighter.\n\nIt’s my own visual reminder that even on the darkest nights, when things feel heavy and suffocating, there's a little flame inside that doesn't go out, just helping find the way back to calm.",
+    status: "available",
+    images: [
+      "assets/img/paintings/neelkanth.png"
+    ]
+  },
+  {
+    id: "perspective",
+    slug: "perspective",
+    title: "PERSPECTIVE",
+    category: "paintings",
+    theme: "",
+    year: "2021",
+    medium: "Acrylic on Gallery wrapped Canvas",
+    dimensions: "3 × 3 ft",
+    edition: "Original Work",
+    editionSize: 1,
+    timeTaken: "",
+    story: "With this piece, I wanted to play heavily with how we view the world, setting up a sharp contrast between deep, moody tones and brilliant electric greens and blues. You see massive, curved forms standing close alongside receding architectural arches and a solitary chair in the distance.\n\nIt shows how our immediate surroundings can feel overwhelming and distorted depending on where we stand. This painting is about shifting our viewpoint, realizing that distance, scale, and meaning change entirely the moment you decide to look at things from a different angle.",
+    status: "available",
+    images: [
+      "assets/img/paintings/perspective.png"
+    ]
+  },
+  {
+    id: "tree-of-life",
+    slug: "tree-of-life",
+    title: "TREE OF LIFE",
+    category: "paintings",
+    theme: "",
+    year: "2021",
+    medium: "Acrylic on Gallery wrapped Canvas",
+    dimensions: "3 × 3 ft",
+    edition: "Original Work",
+    editionSize: 1,
+    timeTaken: "",
+    story: "Breaking this canvas into a grid of nine distinct squares felt like exploring the many shifting faces of existence. Each tree changes moods, moving through fiery autumn reds, deep midnight blues, lush summer greens, and warm twilight tones.\n\nWhen I worked on this, I was thinking about how we aren't just one static thing; we grow, weather different seasons, and transform over time. For me, this piece is a reflection on human growth and resilience, showing that no matter what season of life we are weathering, our roots run deep and our spirit adapts to find its own unique color.",
+    status: "available",
+    images: [
+      "assets/img/paintings/tree-of-life.png"
     ]
   }
 ];
